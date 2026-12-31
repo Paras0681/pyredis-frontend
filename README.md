@@ -1,5 +1,5 @@
 # pyredis frontend
-
+![pyredis-demo page](image.png)
 A React + Vite terminal UI using xterm.js. It is intentionally a thin client:
 commands are sent as plain text over WebSocket, and text responses are printed
 in the terminal.
